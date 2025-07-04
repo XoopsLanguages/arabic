@@ -14,7 +14,7 @@ define('_OXYGEN_VERSION_XOOPS', 'إصدار XOOPS');
 define('_OXYGEN_VERSION_PHP', 'إصدار PHP');
 define('_OXYGEN_VERSION_SMARTY', 'إصدار Smarty');
 define('_OXYGEN_VERSION_MYSQL', 'إصدار MySQL');
-define('_OXYGEN_Server_API', 'واجهة خادم البرمجة (Server API)');
+define('_OXYGEN_SERVER_API', 'واجهة خادم البرمجة (Server API)');
 define('_OXYGEN_OS', 'نظام التشغيل');
 define('_OXYGEN_ABOUT', 'عن XOOPS');
 define('_OXYGEN_ABOUT_TEXT', 'اقرأ صفحة <a href="https://xoops.org/modules/wfchannel/" rel="external">كل شيء عن XOOPS</a> لمزيد من التفاصيل.');

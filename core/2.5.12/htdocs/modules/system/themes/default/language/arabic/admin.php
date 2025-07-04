@@ -14,7 +14,7 @@ define('_OXYGEN_VERSION_XOOPS', 'إصدار زووبس');
 define('_OXYGEN_VERSION_PHP', 'إصدار PHP');
 define('_OXYGEN_VERSION_SMARTY', 'إصدار سمارتي');
 define('_OXYGEN_VERSION_MYSQL', 'إصدار MySQL');
-define('_OXYGEN_Server_API', 'واجهة برمجة تطبيقات الخادم');
+define('_OXYGEN_SERVER_API', 'واجهة برمجة تطبيقات الخادم');
 define('_OXYGEN_OS', 'نظام التشغيل');
 define('_OXYGEN_ABOUT', 'حول زووبس');
 define('_OXYGEN_ABOUT_TEXT', 'اقرأ صفحة <a href="https://xoops.org/modules/wfchannel/" rel="external">كل شيء عن زووبس</a> لمزيد من التفاصيل.');
