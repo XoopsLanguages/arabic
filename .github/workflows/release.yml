@@ -77,7 +77,7 @@ jobs:
       - name: Stamp manifest with release date
         run: |
           TODAY=$(date +%Y-%m-%d)
-          jq --arg date "$TODAY" \'.core["2.7.0"].updated = $date\' manifest.json > manifest.tmp
+          jq --arg date "$TODAY" --arg ver "2.7.0" '.core[$ver].updated = $date' manifest.json > manifest.tmp
           mv manifest.tmp manifest.json
 
       # ── Create or update the rolling \'latest\' GitHub Release ─────────────
