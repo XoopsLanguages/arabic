@@ -1,0 +1,848 @@
+الاختلافات اللغوية
+=====================
+
+فيما يلي اختلافات اللغة من إصدار إلى الإصدار التالي.
+
+
+================================
+2026/09: Version 2.7.4-Beta2
+================================
+/htdocs/modules/profile/language/english/admin.php
+- تمت الإضافة define('_PROFILE_AM_DELETE_FAILED', 'Deleting %s failed; the account was not removed');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- تمت الإضافة define('_MD_AM_TWOFACTORMODE', 'Two-factor authentication');
+- تمت الإضافة define('_MD_AM_TWOFACTORMODEDSC', 'Off pauses every second-factor challenge while keeping each member\'s enrolment. Optional lets members enrol an authenticator app or e-mail codes, and challenges members who have enrolled.');
+- تمت الإضافة define('_MD_AM_TWOFACTORMODE_OFF', 'Off (paused)');
+- تمت الإضافة define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Optional');
+
+/htdocs/language/english/user2fa.php (ملف جديد)
+- تمت الإضافة define('_US_2FA_HTTP_LOGIN', 'This popup cannot complete a two-factor login over HTTP because your password would be sent without encryption. Use the site login instead, or ask the administrator to enable HTTPS for the site.');
+- تمت الإضافة define('_US_2FA_TITLE', 'Second step');
+- تمت الإضافة define('_US_2FA_PROMPT', 'Enter the code from your authenticator app');
+- تمت الإضافة define('_US_2FA_CODE', 'Authenticator code');
+- تمت الإضافة define('_US_2FA_PROMPT_EMAIL', 'We sent a six-digit code to %s. Enter it below.');
+- تمت الإضافة define('_US_2FA_CODE_EMAIL', 'Code from your e-mail');
+- تمت الإضافة define('_US_2FA_SEND', 'Send a new code');
+- تمت الإضافة define('_US_2FA_SENT', 'A new code was sent to %s. It is valid for ten minutes.');
+- تمت الإضافة define('_US_2FA_SEND_WAIT', 'A code was sent less than a minute ago. Check your inbox and spam folder before requesting another one.');
+- تمت الإضافة define('_US_2FA_SEND_FAILED', 'The code could not be sent right now. Try again in a moment, or use a recovery code.');
+- تمت الإضافة define('_US_2FA_EMAIL_SUBJECT', '%s: your sign-in code');
+- تمت الإضافة define('_US_2FA_EMAIL_BODY', 'Your sign-in code for %s is:\n\n%s\n\nIt is valid for %d minutes and works once. If you did not request it, ignore this message and consider changing your password.');
+- تمت الإضافة define('_US_2FA_RECOVERY', 'Use a recovery code instead');
+- تمت الإضافة define('_US_2FA_RECOVERY_HINT', 'Each recovery code works once. Using one sends you an e-mail.');
+- تمت الإضافة define('_US_2FA_SUBMIT', 'Continue');
+- تمت الإضافة define('_US_2FA_STARTAGAIN', 'This sign-in has expired or was interrupted. Please start again.');
+- تمت الإضافة define('_US_2FA_BACKTOLOGIN', 'Back to the login form');
+- تمت الإضافة define('_US_2FA_BADCODE', 'That code was not accepted.');
+- تمت الإضافة define('_US_2FA_LOCKED', 'Too many attempts. The second step is locked for fifteen minutes; a recovery code still works.');
+- تمت الإضافة define('_US_2FA_UNAVAILABLE', 'The second step is not available right now. A recovery code still works, or contact the site administrator.');
+- تمت الإضافة define('_US_2FA_REQUIRED', 'This account has two-factor authentication enabled. Please sign in through the site\'s login page.');
+- تمت الإضافة define('_US_2FA_LOCKED_MAIL_SUBJECT', '%s: second step locked');
+- تمت الإضافة define('_US_2FA_LOCKED_MAIL_BODY', 'Five wrong second-step codes were entered for your account at %s from %s. The second step is locked for fifteen minutes. If this was not you, change your password.');
+- تمت الإضافة define('_US_2FA_RECOVERY_MAIL_SUBJECT', '%s: a recovery code was used');
+- تمت الإضافة define('_US_2FA_RECOVERY_MAIL_BODY', 'A recovery code was used to sign in to your account at %s from %s. That code no longer works. If this was not you, change your password and reset your recovery codes.');
+
+/htdocs/language/english/user2famanage.php (ملف جديد)
+- تمت الإضافة define('_US_2FAM_TITLE', 'Two-factor authentication');
+- تمت الإضافة define('_US_2FAM_PASSWORD', 'Your current password');
+- تمت الإضافة define('_US_2FAM_ENABLE', 'Set up an authenticator');
+- تمت الإضافة define('_US_2FAM_CONFIRM', 'Confirm authenticator');
+- تمت الإضافة define('_US_2FAM_CHOOSE', 'Choose how you want to receive your second step: an authenticator app, or a code by e-mail.');
+- تمت الإضافة define('_US_2FAM_ENABLE_EMAIL', 'Use e-mail codes');
+- تمت الإضافة define('_US_2FAM_EMAIL_HELP', 'E-mail codes: a six-digit code is sent to %s each time you sign in. Less secure than an authenticator app, because anyone who can read your e-mail can pass this step.');
+- تمت الإضافة define('_US_2FAM_EMAIL_STEP', 'We sent a six-digit code to %s. Enter it below to confirm. It is valid for ten minutes.');
+- تمت الإضافة define('_US_2FAM_CONFIRM_EMAIL', 'Confirm e-mail codes');
+- تمت الإضافة define('_US_2FAM_CODE_HELP_EMAIL', 'The six-digit code from the e-mail we just sent you.');
+- تمت الإضافة define('_US_2FAM_ENABLED_EMAIL', 'E-mail codes are enrolled. To make a change, enter your current password and the code we e-mail you, or a recovery code. Use the button below to request a code.');
+- تمت الإضافة define('_US_2FAM_SEND', 'Send me a code');
+- تمت الإضافة define('_US_2FAM_MANUAL', 'Manual setup key');
+- تمت الإضافة define('_US_2FAM_SCAN', 'QR code for your authenticator app');
+- تمت الإضافة define('_US_2FAM_STEP_APP', 'You need an authenticator: any app or password manager that generates time-based one-time codes (TOTP) will work, on your phone or computer. If you do not have one yet, install one of your choice first (e.g. Google Authenticator, Microsoft Authenticator, Aegis or FreeOTP).');
+- تمت الإضافة define('_US_2FAM_STEP_ADD', 'In the app, add an account: scan this QR code, or choose manual entry and type the setup key shown below it.');
+- تمت الإضافة define('_US_2FAM_STEP_CODE', 'The app now shows a six-digit code that changes every 30 seconds. Type the code it shows right now into the field below and confirm.');
+- تمت الإضافة define('_US_2FAM_CODE_HELP', 'The six-digit code your authenticator app shows right now.');
+- تمت الإضافة define('_US_2FAM_HTTP', 'This connection uses plain HTTP. Your password, session, authenticator setup key and recovery codes can be intercepted. Use HTTPS whenever possible.');
+- تمت الإضافة define('_US_2FAM_CODES', 'Save these recovery codes now');
+- تمت الإضافة define('_US_2FAM_CODES_HELP', 'Each code works once. These codes will not be displayed again. Keep them somewhere safe, separate from this account.');
+- تمت الإضافة define('_US_2FAM_DISABLE', 'Disable two-factor authentication');
+- تمت الإضافة define('_US_2FAM_REGENERATE', 'Replace recovery codes');
+- تمت الإضافة define('_US_2FAM_ENABLED', 'An authenticator is enrolled. Enter your current password and an authenticator or recovery code to make a change.');
+- تمت الإضافة define('_US_2FAM_DISABLED', 'Two-factor authentication is disabled.');
+- تمت الإضافة define('_US_2FAM_PAUSED', 'The site has paused two-factor challenges. Your factor is kept, and remember-me remains unavailable for enrolled accounts.');
+- تمت الإضافة define('_US_2FAM_UNAVAILABLE', 'Two-factor setup or management is unavailable. Please contact the site administrator.');
+- تمت الإضافة define('_US_2FAM_STARTAGAIN', 'Setup expired or the account changed. Enter your password to start setup again.');
+- تمت الإضافة define('_US_2FAM_BADPASSWORD', 'Your current password was not accepted.');
+- تمت الإضافة define('_US_2FAM_RESET', 'Reset this user’s two-factor authentication');
+- تمت الإضافة define('_US_2FAM_STATUS_NONE', 'Not enrolled');
+- تمت الإضافة define('_US_2FAM_STATUS_TOTP', 'Authenticator app enrolled');
+- تمت الإضافة define('_US_2FAM_STATUS_EMAIL', 'E-mail codes enrolled');
+- تمت الإضافة define('_US_2FAM_STATUS_UNAVAILABLE', 'Status unavailable');
+- تمت الإضافة define('_US_2FAM_RESET_HELP', 'This disables the user’s second factor, whichever method they enrolled, and revokes their recovery codes and remember-me cookies. Existing signed-in sessions remain active. Enter your own administrator password to confirm.');
+- تمت الإضافة define('_US_2FAM_RESET_DONE', 'The user’s two-factor authentication was reset.');
+- تمت الإضافة define('_US_2FAM_BACK', 'Back to account');
+- تمت الإضافة define('_US_2FAM_DONE', 'Two-factor authentication is enabled.');
+- تمت الإضافة define('_US_2FAM_REPLACED', 'Previous recovery codes have been revoked.');
+- تمت الإضافة define('_US_2FAM_NOTICE_SUBJECT', '%s: two-factor authentication changed');
+- تمت الإضافة define('_US_2FAM_NOTICE_BODY', 'Two-factor authentication or recovery codes were changed for your account at %s from %s. If this was not you, contact the site administrator.');
+- تمت الإضافة define('_US_2FAM_RESET_SUBJECT', '%s: an administrator reset your two-factor authentication');
+- تمت الإضافة define('_US_2FAM_RESET_BODY', 'An administrator disabled your second factor and revoked its recovery codes at %s from %s. Existing signed-in sessions remain active. Sign in and set up two-factor authentication again. Contact the site administrator if this was unexpected.');
+
+/upgrade/language/english/twofactor.php (ملف جديد)
+- تمت الإضافة define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_OK', 'Sodium is available for two-factor authentication.');
+- تمت الإضافة define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_MISSING', 'Two-factor authentication requires the PHP sodium extension. Enable it for the web server and reload this page. Without it, setup and authenticator-code verification are unavailable; enrolled users need a recovery code or an administrator reset. Upgrading can continue with two-factor authentication off.');
+
+/htdocs/install/language/english/twofactor.php
+- تمت الإضافة define('TWOFACTOR_SODIUM', 'Sodium extension: required for two-factor authentication');
+- تمت الإضافة define('TWOFACTOR_SODIUM_MSG', 'Enable the PHP sodium extension for the web server and reload this page before enabling two-factor authentication. Without it, setup and authenticator-code verification are unavailable. Installation can continue with two-factor authentication off.');
+
+================================
+2026/09: Version 2.7.4-Beta1
+================================
+/htdocs/modules/system/language/english/menus/menus.php (ملف جديد — تسميات الواجهة الأمامية لقائمة النظام الافتراضية)
+- تم النقل من /htdocs/modules/system/language/english/admin/menus.php، مع بقاء القيم دون تغيير:
+  define('MENUS_HOME', 'Home');
+  define('MENUS_ADMIN', 'Administration');
+  define('MENUS_ACCOUNT', 'Account');
+  define('MENUS_ACCOUNT_EDIT', 'Edit Account');
+  define('MENUS_ACCOUNT_LOGIN', 'Login');
+  define('MENUS_ACCOUNT_LOGOUT', 'Logout');
+  define('MENUS_ACCOUNT_REGISTER', 'Sign Up');
+  define('MENUS_ACCOUNT_MESSAGES', 'Messages');
+  define('MENUS_ACCOUNT_NOTIFICATIONS', 'Notifications');
+  define('MENUS_ACCOUNT_TOOLBAR', 'Toolbar');
+  (يتم تحديدها وقت العرض من العناوين التي يضبطها include/menu_seed.php؛ الترجمات توضع في
+  language/<lang>/menus/menus.php، راجع menus.dist.php)
+
+/htdocs/modules/system/language/english/admin/users.php
+- تمت الإضافة define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'No such user');
+  (يُستخدم بواسطة admin/users/main.php منذ الإصدار 2.5 لكنه لم يُعرَّف قط؛ أدى PHP 8 إلى ظهور
+  خطأ ثابت غير معرّف بدلاً من إعادة التوجيه)
+
+================================
+2026/08: Version 2.7.3-Final
+================================
+/htdocs/language/english/user.php
+- تمت الإضافة define('_US_SURETOLOGOUT', 'Are you sure you want to log out?');
+  (تسجيل الخروج يطلب الآن تأكيدًا عندما لا يحمل الطلب رمز جلسة)
+
+================================
+2026/08: Version 2.7.3-RC1
+================================
+/htdocs/class/xoopseditor/sceditor/language/english.php (ملف جديد — محرر SCEditor)
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR', 'SCEditor (BBCode)');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_STRIKE', 'Strikethrough');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_LEFT', 'Align left');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_CENTER', 'Align center');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_RIGHT', 'Align right');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_SIZE', 'Font Size');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_SIZE_PROMPT', 'Size (%s):');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_EMAIL', 'Email');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_EMAIL_PROMPT', 'Email address:');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_SITEURL', 'Site URL');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_SITEURL_PROMPT', 'Site-relative path:');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_QUOTE', 'Quote');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_CODE', 'Code');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_LIST', 'Bulleted list');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_IMAGE', 'Image');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_IMAGE_PROMPT', 'Image URL:');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE', 'YouTube');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE_PROMPT', 'YouTube URL or video ID:');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Width:');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Height:');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki link');
+- تمت الإضافة define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki page:');
+
+================================
+2026/07: Version 2.7.1-Final
+================================
+/htdocs/themes/xbootstrap5/language/english/main.php
+- تمت الإضافة define('THEME_COMMENT_OPTIONS', 'Comment View Options');
+  (موجود بالفعل في themes/xswatch5؛ أُضيف هنا لتحقيق التناسق)
+
+تمت إعادة تسمية ثوابت الرسائل الخاصة إلى البادئات القياسية _MD_ / _AM_ / _MI_.
+القيم الإنجليزية لم تتغير، لذا يحتاج المترجمون فقط إلى إعادة تسمية الثوابت في ملفاتهم الخاصة -
+لا حاجة لإعادة الترجمة.
+
+/htdocs/language/english/pmsg.php
+- تمت إعادة التسمية _PM_* -> _MD_PM_* (35 ثابتًا, مثال: _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/main.php
+- تمت إعادة التسمية _PM_* -> _MD_PM_* (69 ثابتًا, مثال: _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/admin.php
+- تمت إعادة التسمية _PM_AM_* -> _AM_PM_* (8 ثابتًا, مثال: _PM_AM_PRUNE -> _AM_PM_PRUNE)
+
+/htdocs/modules/pm/language/english/modinfo.php
+- تمت إعادة التسمية _PM_MI_* -> _MI_PM_* (18 ثابتًا, مثال: _PM_MI_NAME -> _MI_PM_NAME)
+
+================================
+2026/05/17: Version 2.7.1-Betas/RC1
+================================
+/htdocs/modules/system/language/english/admin/blocksadmin.php
+- تمت الإضافة define('_AM_SYSTEM_BLOCKS_INVALID_CLONE', 'Invalid block parameters.');
+
+================================
+2025/03/30: الإصدار 2.7.0-Betas (تم إصداره سابقًا باسم 2.5.12-Betas)
+================================
+/htdocs/install/language/english/install.php
+- تمت الإضافة define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
+- تمت الإضافة define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+/htdocs/modules/system/language/english/admin/modulesadmin.php
+- تمت الإضافة define('_AM_SYSTEM_MODULES_CONFIG_DATA_INVALID', ' ERROR: Skipped malformed config entry %s. ');
+
+/htdocs/modules/system/language/english/admin.php
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS', 'القوائم');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_DESC', 'إدارة قوائم التنقل في الموقع');
+
+/htdocs/modules/system/language/english/modinfo.php
+- تمت إضافة تعريف('_MI_SYSTEM_MENUS_ACTIVE'، 'تمكين نظام القائمة')؛
+- تمت إضافة تعريف('_MI_SYSTEM_MENUS_ACTIVE_DESC'، 'تمكين نظام إدارة القائمة المدمج للتنقل في الموقع')؛
+
+/htdocs/modules/system/language/english/admin/menus.php (ملف جديد)
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_NAV_MAIN'، 'مدير القائمة')؛
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_NAV_BACK'، 'الرجوع إلى قائمة القائمة')؛
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_NAV_CATEGORY', 'عرض الفئة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_NAV_TIPS', '<strong>نصائح:</strong><ul>...');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ACTIVE', 'Active');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ACTIVE_YES', 'ممكّن');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ACTIVE_NO', 'معطل');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_SAVED', 'تم الحفظ بنجاح');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_DELETED', 'تم الحذف بنجاح');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ORDER_SAVED', 'تم حفظ الطلب');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_LISTCAT'، 'قائمة الفئات')؛
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_LISTITEM', 'عناصر القائمة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ADDCAT', 'إضافة فئة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_EDITCAT', 'تحرير الفئة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_DELCAT', 'حذف الفئة');
+- ​​تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATTITLE', 'عنوان الفئة');
+- ​​تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATTITLE_DESC'، 'يمكن استخدام اسم ثابت للغة (مثل MENUS_HOME) هنا حتى تكون التسمية قابلة للترجمة.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATPREFIX', 'بادئة (HTML)');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATPREFIX_DESC', 'علامة اختيارية تظهر قبل عنوان الفئة، مثل رمز Font Awesome.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATSUFFIX', 'Suffix (HTML)');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATSUFFIX_DESC', 'العلامات الاختيارية تظهر بعد عنوان الفئة.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATURL', 'URL');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATURL_DESC', 'رابط للفئة نفسها، مثل "index.php" أو عنوان URL مطلق.');
+- ​​تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATTARGET', 'Link Target');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_CATPOSITION', 'Position');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_DELCAT_CONFIRM', 'هل أنت متأكد من رغبتك في حذف الفئة "%s" وجميع عناصرها؟");
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ADDITEM', 'إضافة عنصر');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_EDITITEM', 'تحرير العنصر');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_DELITEM', 'حذف العنصر');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMTITLE', 'عنوان العنصر');
+- ​​تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMTITLE_DESC', 'يمكن استخدام اسم ثابت اللغة هنا حتى تكون التسمية قابلة للترجمة.');
+- ​​تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMPREFIX', 'بادئة (HTML)');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMPREFIX_DESC', 'علامة اختيارية تظهر قبل عنوان العنصر، مثل رمز Font Awesome.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMSUFFIX', 'Suffix (HTML)');
+- ​​تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMSUFFIX_DESC', 'العلامات الاختيارية تظهر بعد عنوان العنصر. يدعم العنصر النائب <{xoInboxCount}>.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMURL', 'URL');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMTARGET', 'Link Target');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMPOSITION', 'Position');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMPARENT', 'العنصر الأصلي');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ITEMCATEGORY', 'الفئة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_DELITEM_CONFIRM', 'هل أنت متأكد من أنك تريد حذف العنصر "%s" وعناصره الفرعية؟");
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_TARGET_SELF', 'نفس النافذة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_TARGET_BLANK', 'نافذة جديدة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY', 'المجموعات التي يمكنها رؤية هذه الفئة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY_DESC', 'يجب أن يكون لدى المستخدمين حق الوصول إلى الفئة قبل أن يصبح أي من عناصرها مرئيًا.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM', 'المجموعات التي يمكنها رؤية هذا العنصر');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM_DESC', 'يتم التحقق من أذونات العنصر بعد إذن الفئة الأصلية.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_CATNOTFOUND', 'لم يتم العثور على الفئة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_CATPROTECTED'، 'لا يمكن حذف فئة محمية')؛
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_CATINACTIVE', 'لا يمكن التنشيط: الفئة غير نشطة');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMNOTFOUND', 'لم يتم العثور على العنصر');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMPROTECTED'، 'لا يمكن حذف عنصر محمي')؛
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMPARENT'، 'تم تحديد عنصر أصل غير صالح')؛
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMCYCLE', 'لا يمكن تعيين الأصل: سيؤدي إلى إنشاء مرجع دائري');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMDEPTH', 'تم تجاوز الحد الأقصى لعمق التداخل (3 مستويات)');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_PARENTINACTIVE', 'لا يمكن التنشيط: العنصر الأصلي غير نشط');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_NOITEMS'، 'لا توجد عناصر قائمة فرعية في هذه الفئة.');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMEDIT', 'تمكين هذا العنصر قبل تحريره');
+- تمت إضافة تعريف('_AM_SYSTEM_MENUS_ERROR_ITEMDISABLE', 'تمكين هذا العنصر قبل حذفه');
+- تمت إضافة تعريف('MENUS_HOME', 'Home');
+- تمت إضافة تعريف('MENUS_ADMIN', 'الإدارة');
+- تمت إضافة تعريف('MENUS_ACCOUNT', 'الحساب');
+- تمت إضافة تعريف('MENUS_ACCOUNT_EDIT'، 'تحرير الحساب')؛
+- تمت إضافة تعريف('MENUS_ACCOUNT_LOGIN', 'تسجيل الدخول');
+- تمت إضافة تعريف('MENUS_ACCOUNT_LOGOUT', 'تسجيل الخروج');
+- تمت إضافة تعريف('MENUS_ACCOUNT_REGISTER', 'Sign Up');
+- تمت إضافة تعريف('MENUS_ACCOUNT_MESSAGES'، 'الرسائل')؛
+- تمت إضافة تعريف('MENUS_ACCOUNT_NOTIFICATIONS'، 'الإشعارات')؛
+- تمت إضافة تعريف('MENUS_ACCOUNT_TOOLBAR', 'Toolbar');
+
+/htdocs/modules/system/constants.php
+- تمت إضافة تعريف('XOOPS_SYSTEM_MENUS', 19);
+
+/htdocs/modules/system/language/english/blocks.php
+- تم إضافة تعريف('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED'، "تم إهمال حظر 'محتويات الانتظار' منذ XOOPS 2.5.11، يرجى استخدام وحدة الانتظار");
+
+/htdocs/install/language/english/welcome.php
+- إصدارات PHP وMySQL محدثة
+
+/htdocs/modules/pm/language/english/main.php
+تم تحديث التعريف('_MD_PM_EMAIL_DESC', 'عزيزي %s، هذه رسالة منقولة من حسابك على ' . $GLOBALS['xoopsConfig']['sitename']);
+تم تحديث التعريف('_MD_PM_EMAIL_DESC', 'عزيزي %s، هذه رسالة منقولة من حسابك على ' . $GLOBALS['xoopsConfig']['sitename']);
+
+/htdocs/language/english/user.php
+- تم تحديث التعريف('_US_SORRYNOTFOUND', 'عذرًا، لم يتم العثور على معلومات مستخدم مقابلة.');
+- تعريف محدث('_US_SORRYNOTFOUND', 'إذا كان الحساب يطابق المعلومات المقدمة، فسنقوم بمعالجة طلبك. إذا لم تتلق بريدًا إلكترونيًا قريبًا، فيرجى التحقق من مجلد البريد العشوائي أو الاتصال بمسؤول الموقع.');
+
+- تعريف محدث('_US_PWDMAILED', 'كلمة المرور لـ %s تم إرسالها بالبريد.');
+- تعريف محدث('_US_PWDMAILED', 'إذا كان هناك حساب لهذا البريد الإلكتروني، فستتلقى تعليمات إعادة تعيين كلمة المرور. تحقق من مجلد البريد العشوائي إذا لزم الأمر أو اتصل بمسؤول الموقع.');
+
+- ​​تعريف محدث('_US_CONFMAIL', 'تم إرسال رسالة تأكيد بالبريد الإلكتروني لـ %s بالبريد.');
+- تعريف محدث('_US_CONFMAIL', 'إذا كان هناك حساب لهذا البريد الإلكتروني، فستتلقى تعليمات إعادة تعيين كلمة المرور. تحقق من مجلد البريد العشوائي إذا لزم الأمر أو اتصل بمسؤول الموقع.');
+
+/htdocs/class/xoopseditor/tinymce5/language/english.php
+- تمت إعادة تسمية _XOOPS_EDITOR_TINYMCE_LANGUAGE5 إلى _XOOPS_EDITOR_TINYMCE5_LANGUAGE
+
+/htdocs/modules/system/themes/transition/language/english/admin.php
+- تمت إعادة تسمية _OXYGEN_Server_API إلى _OXYGEN_SERVER_API
+
+/htdocs/modules/system/language/english/admin/preferences.php.
+- تمت إضافة تعريف('_MD_AM_SENDMAIL_NOT_FOUND', 'لم يتم العثور على ثنائي إرسال البريد. يرجى التحقق من تكوين الخادم الخاص بك.');
+- تمت إضافة تعريف('_MD_AM_SENDMAIL_HELP_MISSING_BIN'، 'لم يتم اكتشاف ثنائي صالح متوافق مع sendmail. قم بتثبيت MTA (مثل Postfix، msmtp) أو قم بالتبديل إلى SMTP في التفضيلات.');
+
+/htdocs/modules/system/language/english/admin/users.php
+- تمت إضافة تعريف('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'مجموعة غير معروفة');
+
+/htdocs/modules/system/language/english/comment.php
+- تمت إضافة تعريف('_CM_ADDCOMMENT', 'إضافة تعليق');
+
+
+/htdocs/install/language/english/install.php
+- تمت إضافة تعريف('_WEBSITE_NAME', 'موقع XOOPS');
+- تمت إضافة تعريف('_WEBSITE_SLOGAN', 'فقط استخدمه!');
+- تمت إضافة تعريف('_WEBSITE_META_KEYWORDS', 'xoops, إطار عمل تطبيق الويب, cms, نظام إدارة المحتوى');
+- تمت إضافة تعريف('_WEBSITE_FOOTER', "مدعوم من XOOPS © 2001-{X_YEAR} <a href='https://xoops.org' rel='external' title='The XOOPS Project'>مشروع XOOPS</a>");
+- ​​تمت إضافة تعريف('_WEBSITE_COPYRIGHT', 'حقوق الطبع والنشر © 2001-{X_YEAR}');
+- تمت إضافة تعريف('_WEBSITE_DESCRIPTION', 'XOOPS عبارة عن برنامج نصي ديناميكي مفتوح المصدر قائم على الكائنات ومكتوب بلغة PHP.');
+- تمت إضافة تعريف('_WEBSITE_CENSOR_REPLACE', 'OOPS');
+
+
+================================
+2023/10/01: الإصدار 2.5.11-النهائي
+================================
+/language/english/uploader.php
+- تم إضافة تعريف('_ER_UP_MODE_NOT_CHANGED', 'تم تحميل الملف، ولكن لا يمكن تغيير الوضع');
+
+================================
+2023/10/01: الإصدار 2.5.11-RC3
+================================
+
+الملفات التي تم تغييرها:
+upgrade/language/english/upgrade.php
+ترقية/اللغة/الإنجليزية/smarty3.php
+
+htdocs/class/xoopseditor/tinymce/language/english.php
+- تمت إضافة تعريف('_FAILGETIMG', 'فشل في الحصول على الصورة %s');
+
+/htdocs/modules/system/language/english/modinfo.php
+- تمت إضافة تعريف('_MI_DEFAULT_NOTIFICATION_METHOD_DISABLE', 'تعطيل مؤقتًا');
+- تمت إضافة تعريف('_MI_DEFAULT_NOTIFICATION_METHOD_EMAIL', 'Email');
+- تمت إضافة تعريف('_MI_DEFAULT_NOTIFICATION_METHOD_PM'، 'رسالة خاصة')؛
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- تمت إضافة تعريف('_MD_AM_DEFAULT_NOTIFICATION_METHOD'، 'طريقة الإعلام الافتراضية')؛
+- تمت إضافة تعريف('_MD_AM_DEFAULT_NOTIFICATION_METHOD_DESC', 'للمستخدمين الجدد عند الاشتراك في إشعارات من منتدى على سبيل المثال.');
+- تمت إضافة تعريف('_MD_AM_MODULEPREF'،
+
+
+================================
+2023/03/19: الإصدار 2.5.11-RC1
+================================
+
+الملفات التي تم تغييرها:
+htdocs/language/english/global.php
+- تمت إضافة تعريف('_DB_QUERY_ERROR', 'فشل الاستعلام! SQL: %s - خطأ: ');
+- تمت إضافة تعريف('_PRINT', 'Print');
+- تمت إضافة تعريف('_PDF', 'PDF');
+- تمت إضافة تعريف('_OFF', 'Off');
+
+================================
+2021/09/02: الإصدار 2.5.11-Betas
+================================
+
+الملفات التي تم تغييرها:
+htdocs/language/english/admin.php
+- تمت إضافة تعريف('_AD_WARNING_NO_XML', 'ملحق PHP XML مطلوب لهذه الوظيفة.');
+
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- تمت إضافة تعريف('_AM_ADMINSTATS_LAST_MONTH', 'الشهر الماضي');
+- تمت إضافة تعريف('_AM_ADMINSTATS_LAST_WEEK', 'الأسبوع الماضي');
+- تمت إضافة تعريف('_AM_ADMINSTATS_LAST_DAY', 'Last Day');
+- تمت إضافة تعريف('_AM_ADMINSTATS_LAST_HOUR', 'الساعة الأخيرة');
+
+htdocs/language/english/global.php
+- تمت إضافة تعريف('_PRINT', 'Print');
+- تمت إضافة تعريف('_PDF', 'PDF');
+- تمت إضافة تعريف('_OFF', 'Off');
+- تم تغيير التعريف('_ON', 'On'); //من "على"
+
+htdocs/language/english/global.php
+- تم تغيير التعريف('_SIZE', 'الحجم'); // حجم الخط
+- تم تغيير التعريف('_FONT', 'Font'); // عائلة الخطوط
+- تم تغيير التعريف('_COLOR', 'Color'); // لون الخط
+
+htdocs/install/language/english/install.php
+- ​​تمت إضافة تعريف('ERR_COPY_CONFIG_FILE', 'تعذر نسخ ملف التكوين %s');
+
+htdocs/install/language/english/welcome.php
+- تم تغيير إصدارات PHP وMySQL الموصى بها، وتم تغيير الروابط إلى "https:"
+
+htdocs/modules/system/language/english/admin/preferences.php
+- تم تغيير التعريف('_MD_AM_SMTPHOSTDESC', 'إما اسم مضيف واحد أو أسماء مضيفين متعددة مفصولة بفواصل منقوطة.<br>يمكنك أيضًا تحديد منفذ مختلف لكل مضيف باستخدام هذا التنسيق: [اسم المضيف:منفذ] (على سبيل المثال، "smtp1.example.com:25;smtp2.example.com").<br>يمكنك أيضًا تحديد نوع التشفير، على سبيل المثال: (على سبيل المثال، "tls://smtp1.example.com:587;ssl://smtp2.example.com:465").<br>ستتم تجربة المضيفين بالترتيب.');
+
+htdocs/modules/system/language/english/help/blocksadmin.html
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- تم تغيير التعريف('_AM_SYSTEM_MODULES_ADMIN', 'إدارة وحدة XOOPS');
+
+ملفات جديدة:
+htdocs/themes/xswatch4/language/english/main.php
+بدأت كنسخة من xswatch/language/english/main.php ثم:
+- تمت إضافة تعريف('THEME_TOOLBAR_DEBUGMODE', 'وضع التصحيح');
+- تمت إضافة تعريف('THEME_TOOLBAR_THIS_MODULE', 'هذه الوحدة');
+- تمت إضافة تعريف('THEME_PERMISSIONS_LEGEND', 'الأذونات والأسطورة');
+- تمت إضافة تعريف('THEME_INBOX_ALERT', 'PM Alert');
+- تمت إضافة تعريف('THEME_INBOX_LINK', 'انقر هنا لعرض البريد الوارد الخاص بك!');
+- تمت إضافة تعريف('THEME_EVENT_DOWNLOADS', 'تنزيلات الأحداث');
+- تمت إضافة تعريف('THEME_FILE_NAME', 'ملف');
+- تمت إضافة تعريف('THEME_FILE_SIZE', 'الحجم');
+- تمت إضافة تعريف('THEME_CONTROL_NEXT', 'التالي');
+- تمت إضافة تعريف('THEME_CONTROL_PREVIOUS', 'السابق');
+
+htdocs/language/english/user.php
+- تمت إضافة تعريف('_US_DESCRIPTIONMIN', 'الحد الأدنى للطول المطلوب: %s');
+- تمت إضافة تعريف('_US_DESCRIPTIONMAX', 'الحد الأقصى للطول: %s');
+
+htdocs/modules/system/language/english/admin/mailusers.php
+- تمت إضافة تعريف('_AM_SYSTEM_MAILUSERS_MAILTAGS5', '{X_NAME} سيطبع الاسم أو غير الاسم إذا كان فارغًا');
+
+htdocs/modules/system/language/english/admin/images.php
+- تمت إضافة تعريف("_AM_SYSTEM_IMAGES_SCATDELNG"،"لا يمكن حذف هذه الفئة");
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- تمت إضافة تعريف('_AM_SYSTEM_MODULES_INSTALL_THISMODULE', 'مسؤول الوحدة هذه');
+
+الملفات المحذوفة:
+htdocs/modules/system/language/english/admin/users.php
+- تم حذف التعريف('_AM_SYSTEM_USERS_MODIFYUSER', 'تعديل المستخدم');
+- تم حذف التعريف('_AM_SYSTEM_USERS_DELUSER', 'حذف المستخدم');
+- تم حذف التعريف('_AM_SYSTEM_USERS_GO', 'Go!');
+
+================================
+2019/04/29: الإصدار 2.5.10 نهائي
+================================
+التعريفات المضافة/المحذوفة:
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+- تمت إضافة تعريف('_AM_LABEL_BAN_BY_IP', 'حظر عناوين IP على السجلات المحددة:');
+- تمت إضافة تعريف('_AM_BUTTON_BAN_BY_IP', 'IP Ban!');
+- تمت إضافة تعريف('_AM_JS_BANCONFIRM', 'حظر IP موافق؟');
+- تمت إضافة تعريف('_AM_MSG_BANNEDIP', 'عناوين IP محظورة');
+- تمت إضافة تعريف('_AM_ADMINSTATS_TITLE'، 'ملخص سجل الحامي')؛
+
+htdocs/xoops_lib/modules/protector/language/english/modinfo.php
+- تمت إضافة تعريف($constpref . '_ADMINSTATS', 'Overview');
+- تمت إضافة تعريف($constpref . '_BANIP_TIME0DSC', 'وقت التعليق بالثواني لحظر IP التلقائي');
+
+htdocs/language/english/uploader.php
+- تمت إضافة تعريف('_ER_UP_INDEXNOTSET', 'محاولة جلب ملفات متعددة، يجب تعيين الفهرس.');
+
+htdocs/language/english/admin.php
+- تمت إضافة تعريف('_AD_WARNING_OLD_PHP', 'تحذير: فكر في الترقية إلى إصدار أحدث من PHP. يوصى بالإصدار %s أو الإصدار الأحدث وسيكون مطلوبًا في إصدارات XOOPS المستقبلية.');
+
+تعريفات متغيرة
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+-define('_AM_TXT_HOWTOCHANGEDB',"إذا كنت تريد تغيير البادئة،<br> فحرر %s/data/secure.php يدويًا.<br><br>define('XOOPS_DB_PREFIX', '<b>%s</b>');");
+
+htdocs/install/english/welcome.php
+- تم تغيير إصدار PHP الموصى به، وإضافة قسم الملاحظات الخاصة لـ SELinux
+
+/home/richard/sites/x258i/htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- in define of '_AM_MODULEADMIN_ADMIN_FOOTER', changed XOOPS links to 'https://xoops.org'
+
+ملفات جديدة:
+غير متاح
+
+===============================
+2017/08/01: الإصدار 2.5.9 نهائي
+===============================
+التعريفات المضافة/المحذوفة
+
+htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- تمت إضافة تعريف('_AM_MODULEADMIN_ABOUT_AMOUNT', 'Amount');
+- ​​تمت إضافة تعريف('_AM_MODULEADMIN_ABOUT_AMOUNT_TTL', 'الرجاء إدخال المبلغ بالدولار الأمريكي، على سبيل المثال 25.00 دولارًا أمريكيًا')؛
+- تمت إضافة تعريف('_AM_MODULEADMIN_ABOUT_AMOUNT_CURRENCY', 'USD');
+- تمت إضافة تعريف('_AM_MODULEADMIN_ABOUT_AMOUNT_SUGGESTED', '25.00');
+- تمت إضافة تعريف('_AM_MODULEADMIN_ABOUT_AMOUNT_PATTERN', '\\$?[0-9]+(,[0-9]{3})*(\\.[0-9]{0,2})?$');
+- تمت إضافة تعريف('_AM_MODULEADMIN_ABOUT_DONATE_IMG_ALT', 'التبرع باستخدام PayPal أو بطاقة ائتمان رئيسية عبر الإنترنت!');
+
+htdocs/install/language/english/install.php
+*ملاحظة* تم تغيير برنامج التثبيت بشكل كبير، لذا يجب مراجعة هذا الملف عن كثب
+- تمت إضافة تعريف("CURL_HTTP"، "مكتبة URL للعميل (cURL)")؛
+- تمت إضافة تعريف('XOOPS_COOKIE_DOMAIN_LABEL'، 'مجال ملفات تعريف الارتباط لموقع الويب')؛
+- تمت إضافة تعريف('XOOPS_COOKIE_DOMAIN_HELP'، 'مجال لتعيين ملفات تعريف الارتباط. قد يكون فارغًا، أو المضيف الكامل من عنوان URL (www.example.com)، أو المجال المسجل بدون نطاقات فرعية (example.com) للمشاركة عبر النطاقات الفرعية (www.example.com وblog.example.com.)');
+- تمت إضافة تعريف('INTL_SUPPORT', 'وظائف التدويل');
+- تمت إضافة تعريف('XOOPS_SOURCE_CODE', "XOOPS على GitHub");
+- تمت إضافة تعريف('XOOPS_INSTALLING', 'Installing');
+- تمت إضافة تعريف('XOOPS_ERROR_ENCOUNTERED', 'Error');
+- تمت إضافة تعريف('XOOPS_ERROR_SEE_BELOW', 'انظر أدناه للحصول على الرسائل.');
+- تمت إضافة تعريف('MODULES_AVAILABLE', 'الوحدات النمطية المتاحة');
+- تمت إضافة تعريف('INSTALL_THIS_MODULE', 'Add %s');
+
+htdocs/install/language/english/finish.php
+- قم بالتغيير لإحالة المستخدمين الجدد إلى xoops.org للحصول على معلومات حول الوحدات والموضوعات
+
+htdocs/language/english/global.php
+- تمت إضافة تعريف('_UPLOAD', 'تحميل');
+- تمت إضافة تعريف('_SELECTFILES'، 'تحديد الملفات')؛
+- تمت إضافة تعريف('_DROPFILESHERE', 'إفلات الملفات هنا');
+- تمت إضافة تعريف('_RETRY', 'إعادة المحاولة');
+- تمت إضافة تعريف('_OK', 'Ok');
+- تمت إضافة تعريف('_FORMATPROGRESS', '{percent}% من {total_size}');
+- تمت إضافة تعريف('_FAILUPLOAD', 'فشل التحميل!');
+- تمت إضافة تعريف('_WAITINGFORRESPONSE', 'جارٍ المعالجة...');
+- تمت إضافة تعريف('_PAUSED', 'Paused');
+- تمت إضافة تعريف('_PROCESSINGDROPPEDFILES', 'جارٍ معالجة الملفات المسقطة...');
+- تمت إضافة تعريف('_TYPEERROR', '{ملف} له امتداد غير صالح. الامتداد (الامتدادات) الصالحة: {extensions}!');
+- تمت إضافة تعريف('_SIZEERROR', '{file} كبير جدًا، والحد الأقصى لحجم الملف هو {sizeLimit}!');
+- تمت إضافة تعريف('_MINSIZEERROR', '{file} صغير جدًا، الحد الأدنى لحجم الملف هو {minSizeLimit}!');
+- تمت إضافة تعريف('_EMPTYERROR', '{ملف} فارغ، يرجى تحديد الملفات مرة أخرى بدونه!');
+- تمت إضافة تعريف('_NOFILESERROR', 'لا توجد ملفات للتحميل!');
+- تمت إضافة تعريف('_TOOMANYITEMSERROR', 'سيتم تحميل عدد كبير جدًا من العناصر ({netItems}). الحد الأقصى للعناصر هو {itemLimit}!');
+- تمت إضافة تعريف('_MAXHEIGHTIMAGEERROR', 'الصورة طويلة جدًا!');
+- تمت إضافة تعريف('_MAXWIDTHIMAGEERROR', 'الصورة واسعة جدًا!');
+- تمت إضافة تعريف('_MINHEIGHTIMAGEERROR', 'الصورة ليست طويلة بدرجة كافية!');
+- تمت إضافة تعريف('_MINWIDTHIMAGEERROR', 'الصورة ليست واسعة بدرجة كافية!');
+- تمت إضافة تعريف('_RETRYFAILTOOMANYITEMS', 'فشلت إعادة المحاولة - لقد وصلت إلى الحد الأقصى للملف الخاص بك!');
+- تمت إضافة تعريف('_ONLEAVE', 'جارٍ تحميل الملفات، إذا غادرت الآن فسيتم إلغاء التحميل!');
+- تمت إضافة تعريف('_UNSUPPORTEDBROWSERIOS8SAFARI', 'خطأ غير قابل للاسترداد - لا يسمح هذا المتصفح بتحميل الملفات من أي نوع بسبب أخطاء خطيرة في iOS8 Safari. الرجاء استخدام iOS8 Chrome حتى تقوم Apple بإصلاح هذه المشكلات!');
+
+htdocs/language/english/uploader.php
+- ​​تمت إضافة تعريف('_ER_UP_INISIZE'، 'الملف الذي تم تحميله يتجاوز توجيه upload_max_filesize في php.ini')؛
+- تمت إضافة تعريف('_ER_UP_FORMSIZE'، 'الملف الذي تم تحميله يتجاوز توجيه MAX_FILE_SIZE الذي تم تحديده في نموذج HTML')؛
+- تمت إضافة تعريف('_ER_UP_PARTIAL', 'تم تحميل الملف الذي تم تحميله جزئيًا فقط');
+- تمت إضافة تعريف('_ER_UP_NOFILE', 'لم يتم تحميل أي ملف');
+- تمت إضافة تعريف('_ER_UP_NOTMPDIR', 'مجلد مؤقت مفقود');
+- تمت إضافة تعريف('_ER_UP_CANTWRITE', 'فشل في كتابة الملف إلى القرص');
+- تمت إضافة تعريف('_ER_UP_EXTENSION', 'توقف تحميل الملف عن طريق الامتداد. عرض phpinfo()');
+- تمت إضافة تعريف('_ER_UP_UNKNOWN'، 'خطأ غير معروف في التحميل')؛
+
+htdocs/language/english/user.php
+- تم حذف التحديد('_US_USECOOKIE', 'تخزين اسم المستخدم الخاص بي في ملف تعريف الارتباط لمدة عام واحد');
+
+htdocs/modules/profile/language/english/admin.php
+- تمت إضافة تعريف('_PROFILE_AM_CANNOTDEACTIVATEWEBMASTERS', 'لا يمكنك إلغاء تنشيط حساب مشرف الموقع');
+
+htdocs/modules/system/language/english/admin/comments.php
+- تمت إضافة تعريف('_MP_DELETECOUNT', 'عدد الأعضاء في المجموعة كبير جدًا (> 4,000)');
+
+htdocs/modules/system/language/english/admin/userrank.php
+- تمت إضافة تعريف('_AM_SYSTEM_USERRANK_ERROR', 'أخطاء');
+
+upgrade/language/english/upgrade.php
+- تمت إضافة تعريف('_LANGUAGE', 'Language');
+- تمت إضافة تعريف('_SUPPORT', 'Support');
+- ​​تمت إضافة تعريف('_XOOPS_SOURCE_CODE', 'XOOPS على GitHub');
+- تمت إضافة تعريف('_PATCH_COUNT', 'مجموعات التصحيح');
+- تمت إضافة تعريف('_USERNAME_PLACEHOLDER', 'اسم المستخدم الخاص بك');
+- ​​تمت إضافة تعريف('_PASSWORD_PLACEHOLDER', 'كلمة المرور الخاصة بك');
+- تمت إضافة تعريف('_CONTINUE', 'Continue');
+- تمت إضافة تعريف('XOOPS_ERROR_ENCOUNTERED', 'Error');
+- تمت إضافة تعريف('XOOPS_ERROR_SEE_BELOW', 'انظر أدناه للحصول على الرسائل.');
+
+htdocs/themes/xbootstrap/language/english/main.php
+- تمت إضافة تعريف("THEME_USER_WELCOME"، "مرحبًا")؛
+
+ملفات جديدة:
+- htdocs/modules/system/themes/transition/language/english/admin.php
+- htdocs/modules/system/themes/transition/language/english/localsupport.php
+
+- الترقية/اللغة/الإنجليزية/
+*ملاحظة* تم تغيير رمز الترقية بشكل كبير، لذا يجب مراجعة هذه الملفات عن كثب
+- نقل كافة ملفات لغة التصحيح من أدلة التصحيح إلى الترقية/اللغة/*
+  أي أصبحت ترقية/upd-2.0.18-to-2.3.0/language/english.php
+  ترقية/اللغة/الإنجليزية/upd-2.0.18-to-2.3.0.php
+
+- ترقية/لغة/english/support.php (مثل htdocs/install/language/english/support.php)
+- ترقية/اللغة/الإنجليزية/welcome.php
+
+===============================
+2016/05/27: الإصدار 2.5.8
+===============================
+التعريفات المضافة/المحذوفة
+
+/install/language/english/install.php
+/modules/system/language/english/admin/modulesadmin.php
+- تمت إضافة تعريف('_AM_SYSTEM_MODULES_INSTALL_MORE'،"تثبيت المزيد من الوحدات");
+
+/modules/system/language/english/admin/users.php
+تعريف('_AM_SYSTEM_USERS_ACTIVATE', 'تنشيط المستخدم');
+
+/modules/system/language/english/blocks.php
+define('_MB_SYSTEM_BLOCK_HEIGHT',"ارتفاع الكتلة (الخطوط)");
+
+install/language/english/install.php
+تعريف('CHMOD_CHGRP_REPEAT', 'إعادة المحاولة');
+define('CHMOD_CHGRP_IGNORE', 'Use Anyway');
+تعريف('CHMOD_CHGRP_ERROR', 'قد لا يتمكن المثبت من كتابة ملف التكوين %1$s.<p>يقوم PHP بكتابة الملفات ضمن المستخدم %2$s والمجموعة %3$s.<p>الأمر الخطير
+
+تعريفات متغيرة
+xoops_lib/modules/protector/language/english/modinfo.php
+تعريف($constpref . '_HIJACK_TOPBITDSC', ...
+
+/modules/system/themes/default/language/english/admin.php
+تعريف('_OXYGEN_CODESVN', 'مستودع الكود');
+
+install/language/english/install.php
+تعريف('SAVED_MAINFILE', 'تم حفظ الإعدادات');
+define('ERR_NEED_WRITE_ACCESS', 'يجب منح الخادم حق الوصول للكتابة إلى الملفات والمجلدات التالية<br />(على سبيل المثال <em>chmod 775 Directory_name</em> على خادم UNIX/LINUX)<br />إذا لم تكن متوفرة أو لم يتم إنشاؤها بشكل صحيح، فيرجى إنشاؤها يدويًا وتعيين الأذونات المناسبة.');
+تعريف('ERR_COPY_MAINFILE', 'تعذر نسخ ملف التوزيع إلى %s');
+define('ERR_WRITE_MAINFILE', 'تعذرت الكتابة في %s. يرجى التحقق من إذن الملف والمحاولة مرة أخرى.');
+تعريف('ERR_READ_MAINFILE', 'تعذر فتح %s للقراءة');
+
+/modules/system/themes/zetadigme/language/english/admin.php
+تعريف('_MD_CODESVN', 'مستودع الكود');
+
+ملفات جديدة:
+/language/english/stopwords.php
+/language/english/xmf.php
+
+مثال محدث لفئة XoopsMailerLocal:
+htdocs/language/english/xoopsmailerlocal.php
+
+===============================
+2014/06/14: الإصدار 2.5.7 نهائي
+===============================
+التعريفات المضافة/المحذوفة
+
+/install/language/english/install.php
+- تمت إضافة تعريف('WRITTEN_LICENSE',"Written XOOPS %s مفتاح الترخيص: <strong>%s</strong>");
+
+===============================
+2014/03/18: الإصدار 2.5.7 RC1
+===============================
+التعريفات المضافة/المحذوفة
+
+/modules/system/language/english/admin.php
+- تمت إضافة تعريف('_AM_SYSTEM_USAGE'،"الاستخدام");
+- تمت إضافة تعريف('_AM_SYSTEM_ACTIVE',"Active");
+
+
+===============================
+2012/04/15: الإصدار 2.5.5
+===============================
+التعريفات المضافة/المحذوفة
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- تمت إضافة تعريف("_AM_MODULEADMIN_HOME"، "الصفحة الرئيسية")؛
+- تمت إضافة تعريف("_AM_MODULEADMIN_DASHBOARD"، "Dashboard")؛
+- تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT"، "حول")؛
+- تمت إضافة تعريف("_AM_MODULEADMIN_PERMISSIONS"، "الأذونات")؛
+- ​​تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT_RELEASEDATE"،تم الإصدار: ");
+- تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT_AUTHOR"،"المؤلف:");
+- تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT_CREDITS"،"الائتمانات:")؛
+- تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT_LICENSE"،"License: ");
+- تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT_AUTHOR_NAME"،"اسم المؤلف:");
+- تمت إضافة تعريف("_AM_MODULEADMIN_ABOUT_AUTHOR_INFO"،"معلومات المؤلف");
+- تمت إضافة تعريف("_AM_MODULEADMIN_ADMIN_FOOTER"، "<div class='center Smallsmall italic Pad5'>تتم صيانة هذه الوحدة بواسطة <a class='tooltip' rel='external' href='http://xoops.org/' title='زيارة مجتمع XOOPS'>مجتمع XOOPS</a></div>");
+
+/language/english/calendar.php
+- تمت إضافة تعريف("_CAL_FORMAT"،"Y-m-d")؛
+
+/xoops_lib/modules/protector/language/english/modinfo.php
+
+- تمت إضافة تعريف($constpref."_ADMINHOME"،"Home")؛
+- تمت إضافة تعريف($constpref."_ADMINABOUT"،"About")؛
+- تمت إضافة تعريف($constpref.'_STOPFORUMSPAM_ACTION','Stop Forum Spam');
+- تمت إضافة تعريف($constpref.'_STOPFORUMSPAM_ACTIONDSC','التحقق من بيانات POST ضد مرسلي البريد العشوائي المسجلين في قاعدة بيانات www.stopforumspam.com. يتطلب php CURL lib.');
+
+
+/install/language/english/install.php
+- تمت إضافة تعريف( "FILTER_FUNCTIONS"، "وظائف التصفية")؛
+
+/language/english/global.php
+- تمت إضافة تعريف('_DBDATESTRING', 'Y-m-d');
+- تمت إضافة تعريف('_DBTIMESTRING', 'H:i:s');
+- تمت إضافة تعريف('_DBTIMESTAMPSTRING', 'Y-m-d H:i:s');
+
+/language/english/pmsg.php
+- تمت إضافة تعريف('_MD _MD_PM_READ', 'مقروء بالفعل');
+
+/modules/system/language/english/admin.php
+- تمت إضافة تعريف("_AM_SYSTEM_UNINSTALL"،"Uninstall")؛
+
+أنظر أيضاً:
+/modules/profile/docs/lang_diff.txt
+
+===============================
+2011/11/17: الإصدار 2.5.4
+===============================
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+_AM_MODULEADMIN_CONFIG_DB
+_AM_MODULEADMIN_CONFIG_ADMIN
+
+===============================
+2011/10/10: الإصدار 2.5.4 RC
+===============================
+
+ملفات جديدة:
+الوحدات/pm/language/english/help/help.html
+الوحدات/الملف الشخصي/اللغة/الإنجليزية/مساعدة/help.html
+الوحدات/الحامي/اللغة/الإنجليزية/مساعدة/help.html
+
+التعريفات المضافة/المحذوفة
+
+/language/english/pmsg.php
+حذف تعريف('_MD _MD_PM_READ', 'مقروء بالفعل');
+
+/language/english/user.php
+- تمت إضافة تعريف('_US_SKYPE', 'Skype');
+- تمت إضافة تعريف('_US_FACEBOOK', 'Facebook');
+
+/modules/pm/language/english/main.php
+- تم حذف التعريف("_MD _MD_PM_RECEIVE"،"RECEIVE")؛
+- تم حذف التعريف("_MD _MD_PM_POST"،"POST");
+- تم حذف التعريف("_MD _MD_PM_READBOX"،"READBOX")؛
+- تم حذف التعريف("_MD _MD_PM_RSAVEBOX"،"Receive_SAVEBOX")؛
+- تم حذف التعريف("_MD_PM_SENTBOX"،"SENTBOX")؛
+- تم حذف التعريف("_MD_PM_PSAVEBOX"،"Post_SAVEBOX")؛
+- ​​تم الحذف تعريف("_MD_PM_SAVED"،"تم الحفظ بنجاح");
+- تم حذف التعريف("_MD_PM_TOC"،"من:");
+- تم حذف التعريف("_MD_PM_UID"،معرف المرسل");
+
+/language/english/findusers.php
+- تمت إضافة تعريف('_MA_USER_FACEBOOK', 'Facebook Link'); // للقيام
+- تمت إضافة تعريف('_MA_USER_SKYPE', 'Skype Link');// TO DO
+
+/modules/pm/language/english/modinfo.php
+- تمت إضافة تعريف("_MI_PM_ABOUT"، "حول")؛
+
+/modules/profile/language/english/admin.php
+- تمت إضافة تعريف('_PROFILE_AM_ACTION', 'Action');
+
+/modules/profile/language/english/modinfo.php
+- تمت إضافة تعريف("_PROFILE_MI_ABOUT"، "حول")؛
+- تمت إضافة تعريف("_PROFILE_MI_HOME"، "الصفحة الرئيسية")؛
+
+
+/modules/system/language/english/admin/preferences.php
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_GENERAL"،"الإعدادات العامة");
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_USERSETTINGS"،"إعدادات معلومات المستخدم");
+- تم حذف التحديد("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_METAFOOTER"،"العلامات التعريفية والتذييل");
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_CENSOR"،"خيارات الرقابة على الكلمات");
+- تم حذف التحديد("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_SEARCH"،"خيارات البحث")؛
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_MAILER"،"إعداد البريد الإلكتروني");
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_AUTHENTICATION"،"خيارات المصادقة")؛*/
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_GENERAL"،"A faire");
+- تم حذف التحديد("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_USERSETTINGS"،"مناسبة");
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_METAFOOTER"،"A faire");
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_CENSOR"،"A faire");
+- تم حذف التحديد("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_SEARCH"،"معرض")؛
+- ​​تم حذف التحديد("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_MAILER"،"A faire");
+- تم حذف التعريف("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_AUTHENTICATION"،"A faire");
+- تم حذف التعريف("_MD_AM_LOADINGIMG", "عرض جارٍ التحميل... الصورة؟");
+- تم حذف التعريف("_MD_AM_CHNGUTHEME"، "تغيير سمة جميع المستخدمين");
+
+/modules/system/language/english/admin/users.php
+- ​​تمت إضافة تعريف("_AM_SYSTEM_USERS_ACCEPT_EMAIL"،"قبول البريد الإلكتروني من المسؤول");
+
+- تم حذف التعريف("_AM_SYSTEM_USERS_NAV_MANAGER"،"Users Manager");
+- تم حذف التعريف("_AM_SYSTEM_USERS_USERPOST"،"مشاركات المستخدم");
+- تم حذف التعريف("_AM_SYSTEM_USERS_STORIES"،"Stories")؛
+- تم حذف التعريف("_AM_SYSTEM_USERS_COMMENTS"، "التعليقات")؛
+- تم حذف التحديد("_AM_SYSTEM_USERS_PTBBTSDIYT"،اضغط على الزر أدناه لمزامنة البيانات إذا كنت تعتقد أن معلومات منشورات المستخدم أعلاه لا تشير إلى الحالة الفعلية");
+- تم حذف التعريف("_AM_SYSTEM_USERS_CNGTCOM"،"تعذر الحصول على إجمالي التعليقات");
+- تم حذف المحدد("_AM_SYSTEM_USERS_CNGTST"،"تعذر الحصول على إجمالي القصص");
+- تم حذف التعريف("_AM_SYSTEM_USERS_LIST"،"List");
+- تم حذف التعريف("_AM_SYSTEM_USERS_USERPOST"،"مشاركات المستخدم");
+- تم حذف التعريف("_AM_SYSTEM_USERS_STORIES"،"Stories")؛
+- تم حذف التعريف("_AM_SYSTEM_USERS_COMMENTS"، "التعليقات")؛
+- تم حذف التحديد("_AM_SYSTEM_USERS_PTBBTSDIYT"،اضغط على الزر أدناه لمزامنة البيانات إذا كنت تعتقد أن معلومات منشورات المستخدم أعلاه لا تشير إلى الحالة الفعلية");
+- تم حذف التعريف("_AM_SYSTEM_USERS_CNGTCOM"،"تعذر الحصول على جميع التعليقات");
+- تم حذف التحديد("_AM_SYSTEM_USERS_CNGTST"،"تعذر الحصول على جميع القصص");
+- تم حذف التعريف("_AM_SYSTEM_USERS_LIST"،"List");
+
+xoops_lib/modules/protector/language/english/admin.php
+- تمت إضافة تعريف("_AM_ADV_REGISTERGLOBALS2"،"ووضع السطر أدناه فيه:");
+
+الملفات التي تم تغييرها:
+
+/modules/system/language/english/admin/users.php (Mamba)/
+/language/english/mail_template/activated.tpl
+/language/english/mail_template/adminactivate.tpl
+/language/english/mail_template/lostpass1.tpl
+/language/english/mail_template/lostpass2.tpl
+/language/english/mail_template/register.tpl
+/language/english/mail_template/welcome.tpl
+/modules/system/language/english/admin/avatars.php
+/modules/system/language/english/admin/banners.php
+/modules/system/language/english/admin/blocksadmin.php
+/modules/system/language/english/admin/comments.php
+/modules/system/language/english/admin/preferences.php
+/modules/system/language/english/admin/userrank.php
+/modules/system/language/english/admin/users.php
+/modules/system/language/english/help/mailusers.html
+/modules/system/language/english/help/preferences.html
+/modules/system/language/english/admin.php
+/modules/system/language/english/blocks.php
+/modules/system/language/english/modinfo.php
+/modules/system/themes/default/language/english/admin.php
+/modules/system/themes/zetadigme/language/english/admin.php
+/themes/suico/language/english/main.php
+/themes/zetagenesis/language/english/main.php
+
+
+===============================
+2011/10/05: الإصدار 2.5.4 بيتا
+===============================
+- تم تحديث العديد من الترجمات الإنجليزية (DCrussader/Mamba)
+- اللغة المحذوفة/english/calendar.php _CAL_DEF_DATE_FORMAT
+- اللغة المحذوفة/english/calendar.php _CAL_TT_DATE_FORMAT
+- الوحدات المحذوفة/system/language/english/admin/users.php _AM_SYSTEM_USERS_NAV_MANAGER
+- الوحدات المحذوفة/system/language/english/admin/preferences.php _MD_AM_LOADINGIMG
+- الوحدات المحذوفة/system/language/english/admin/preferences.php _MD_AM_CHNGUTHEME
+- الوحدات المحذوفة/pm/language/english/admin/main.php _MD_PM_RECEIVE, _MD_PM_POST, _MD_PM_READBOX, _MD_PM_RSAVEBOX, _MD_PM_SENTBOX, _MD_PM_PSAVEBOX, _MD_PM_SAVED, _MD_PM_TOC
+- تمت إضافة /modules/profile/language/english/admin.php _PROFILE_AM_ACTION
+- تمت إضافة /modules/profile/language/english/main.php _PROFILE_MI_ABOUT
+- تمت إضافة /modules/profile/language/english/main.php _PROFILE_MI_HOME
+- تمت إضافة /modules/pm/language/english/modinfo.php _MI_PM_ABOUT
+- الوحدات المضافة/system/language/english/admin/users.php _AM_SYSTEM_USERS_FACEBOOK, _AM_SYSTEM_USERS_SKYPE
+- تمت إضافة لغة/english/user.php _US_SKYPE, _US_FACEBOOK
+
+xoops_lib/modules/protector/language/english/modinfo.php
+- تمت إضافة تعريف($constpref.'_STOPFORUMSPAM_ACTION','Stop Forum Spam');
+- تمت إضافة تعريف($constpref.'_STOPFORUMSPAM_ACTIONDSC','التحقق من بيانات POST ضد مرسلي البريد العشوائي المسجلين في قاعدة بيانات www.stopforumspam.com. يتطلب php CURL lib.');
+
+
+
+===============================
+2011/09/06: الإصدار 2.5.2 RC
+===============================
+ - تمت إضافة لغة/english/misc.php _MSC_CLICK_TO_OPEN_IMAGE, _MSC_RESIZED_IMAGE, _MSC_ORIGINAL_IMAGE
+ - تمت إضافة اللغة/english/pmsg.php _MD_PM_SURE_TO_DELETE، _MD_PM_READ
+ - الوحدات المضافة/pm/language/english/admin/main.php _MD_PM_READ, _MD_PM_SUBJECT_ICONS
+ - Modules\system/language/english/admin/tplsets.php _AM_SYSTEM_TEMPLATES_SET
+ - تمت إزالة الوحدات النمطية/system/themes/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+ - تمت إزالة الوحدات النمطية/system/language/english/admin/blocksadmin.php _AM_SYSTEM_BLOCKS_SAVE
+ - تمت إضافة لغة/english/calendar.php _CAL_DEF_DATE_FORMAT
+ - تمت إضافة لغة/english/calendar.php _CAL_TT_DATE_FORMAT
+
+===============================
+2011/03/15: الإصدار 2.5.1 RC
+===============================
+
+ثوابت اللغة المضافة:
+  Modules/system/language/english/admin/images.php _AM_SYSTEM_IMAGES_URL
+  Modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+
+ثوابت اللغة المعدلة:
+  Modules/system/themes/default/language/english/admin/admin.php _OXYGEN_ABOUT_TEXT, _OXYGEN_WEBSITE
+  Modules/system/language/english/helper/help_center.html, Modulesadmin.html
+
+تمت إزالة ثوابت اللغة:
+  Modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _OXYGEN_SOURCEFORGE_TEXT, _OXYGEN_POWERED_BY
+  Modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _OXYGEN_SOURCEFORGE_TEXT, _OXYGEN_POWERED_BY
