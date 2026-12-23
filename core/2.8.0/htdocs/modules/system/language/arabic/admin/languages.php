@@ -1,8 +1,8 @@
 <?php
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'العلم (اختياري)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'علامة تلقائية (حسب اللغة)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'يتم تعيين العلم تلقائيا. اختر ملف PNG محليًا من الصور/الأعلام لتجاوزه، أو امسح اسم الملف لاستعادة الاختيار التلقائي.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'علم تلقائي (حسب اللغة)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'يتم تعيين علم تلقائيًا. اختر علمًا آخر من images/flags، أو اختر العلم التلقائي للعودة إليه.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'تنزيل النتائج');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'تم التنزيل والتثبيت');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'تم إرسال ملف ZIP إلى المتصفح (غير مثبت)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'تم تحديث ملفات المص
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'معاينة الكود');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'قم بالتصفية حسب اسم اللغة أو الرمز');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'محدد (بما في ذلك الصفوف المخفية):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'عرض لغة متصفح الزوار الجدد لهم، إذا كانت ممكَّنة هنا');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'وإلا يرى الزوار الجدد اللغة الافتراضية. كتلة اللغة واللغة المحددة في ملف المستخدم لهما الأولوية دائمًا.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'تطهير ذاكرة التخزين المؤقت للترجمة');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'قم بتحديث الترجمات بعد التعديلات اليدوية. يقوم أيضًا بمسح كافة ذاكرة التخزين المؤقت لإخراج Smarty المقدمة.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'تم مسح ذاكرات التخزين المؤقت للإخراج Smarty والترجمة.');

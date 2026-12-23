@@ -97,4 +97,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'تمكين نظام إدارة القا�
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'تمكين إدارة اللغات');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'إدارة سجل اللغات وحزم اللغات وفحوصات الصحة وتجاوزات الترجمة.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'البدء بلغة المتصفح');
 define('_MI_SYSTEM_BNAME14', 'مبدّل اللغة');
