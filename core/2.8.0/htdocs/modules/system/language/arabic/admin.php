@@ -84,6 +84,6 @@ define('_AM_SYSTEM_ACTIVE', 'نشط');
 define('_AM_SYSTEM_MENUS', 'القوائم');
 define('_AM_SYSTEM_MENUS_DESC', 'إدارة قوائم التنقل بالموقع');
 
-// 2.8.0
+// XOOPS 2.8.0
 define('_AM_SYSTEM_LANGUAGES', 'اللغات');
 define('_AM_SYSTEM_LANGUAGES_DESC', 'إدارة لغات واجهة المستخدم المثبتة وحالة حزم اللغات وتجاوزات ترجمة الموقع.');

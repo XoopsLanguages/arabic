@@ -58,3 +58,8 @@ define('_BANNERS_NO_ID', 'لم يتم الكشف عن رقم تعريف صالح
 //2.7.0
 
 define('_BANNERS_NO_FLASH', '>عذرًا، ملفات فلاش (.swf) لم تعد مدعومة. يرجى استخدام تنسيق فيديو حديث.');
+
+// ---- scaffolded for [arabic] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'تسجيل الخروج من منطقة عملاء اللافتات؟');
+define('_BANNERS_LOGGED_OUT', 'لقد سجلت الخروج من منطقة عملاء اللافتات.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'إرسال إحصائيات اللافتة %d إلى عنوان البريد الإلكتروني لحسابك؟');

@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'تعطيل التعليقات');
 define('_CM_USER', 'الاسم');
 define('_CM_EMAIL', 'البريد الإلكتروني');
 define('_CM_URL', 'الموقع الإلكتروني');
+
+// ---- scaffolded for [arabic] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'تعذر حفظ التعليق.');

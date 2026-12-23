@@ -37,3 +37,6 @@ define('_CONTINUE', 'متابعة');
 define('XOOPS_ERROR_ENCOUNTERED', 'خطأ');
 define('XOOPS_ERROR_SEE_BELOW', 'راجع الرسائل أدناه.');
 define('_FILE_ACCESS_ERROR', 'تعذر الوصول إلى الملف %s');
+
+// ---- scaffolded for [arabic] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'تبديل التنقل');

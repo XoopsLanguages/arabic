@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'تذكرني');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'ارتفاع القالب (بالأسطر)');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "القالب 'المحتويات المنتظرة' مهمل منذ XOOPS 2.5.11، يرجى استخدام وحدة الانتظار");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'اللغة');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'عرض اللغة');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'شبكة الأعلام');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'الأعلام والأسماء الأصلية');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'الأسماء الأصلية فقط');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'قائمة منسدلة');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'الأعمدة (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'عرض العلم بالبكسل (16–48)');

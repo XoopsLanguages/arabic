@@ -62,3 +62,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'سجل(ات)');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>يمكنك تنفيذ صيانة بسيطة لتركيب XOOPS الخاص بك: تنظيف الكاش وجدول الجلسات، وصيانة الجداول.</li>
 </ul>');
+
+// ---- scaffolded for [arabic] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'تعذر إنشاء مجلد النسخ أو حمايته، لذلك لم تتم كتابة أي نسخة.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'تمت كتابة النسخة، لكن تعذر تقييد أذوناتها للمالك فقط (0600). افحص الملف قبل تركه على الخادم.');

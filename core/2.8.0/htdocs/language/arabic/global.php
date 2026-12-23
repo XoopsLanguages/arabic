@@ -277,3 +277,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [arabic] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'إظهار كلمة المرور');
+define('_HIDE_PASSWORD', 'إخفاء كلمة المرور');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'لم يتم حفظ الحساب: تعذرت قراءة مستواه الحالي. يرجى المحاولة مرة أخرى.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'لم يتم تفعيل الحساب: تعذر نسيان الأجهزة المحفوظة الخاصة به. يرجى المحاولة مرة أخرى.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'لم يتم حفظ الحساب: تم تغيير مستواه بواسطة شخص آخر في هذه الأثناء. أعد تحميل الحساب وحاول مرة أخرى.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'تعذر حفظ الحساب.');

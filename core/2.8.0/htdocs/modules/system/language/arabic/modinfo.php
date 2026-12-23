@@ -94,7 +94,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'رسالة خاصة');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'تمكين نظام القائمة');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'تمكين نظام إدارة القائمة المدمج للتنقل في الموقع');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'تمكين إدارة اللغات');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'إدارة سجل اللغات وحزم اللغات وفحوصات الصحة وتجاوزات الترجمة.');
 define('_MI_SYSTEM_BNAME14', 'مبدّل اللغة');

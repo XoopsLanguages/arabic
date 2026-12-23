@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'روابط');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'عناصر');
+
+// ---- scaffolded for [arabic] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'لا توجد نشرة أمنية منشورة تغطي إصداراً مثبّتاً (تم التحقق عبر Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'التحقق من النشرات الأمنية غير متاح.');

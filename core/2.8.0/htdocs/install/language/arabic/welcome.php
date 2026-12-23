@@ -19,7 +19,7 @@ $content = '
 <h3>متطلبات</h3>
 <ul>
     <li>WWW الخادم (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>، IIS، الخ)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 أو أعلى، 8.4+ يوصى به</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 أو أعلى، 8.5+ يوصى به</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 أو أعلى، 8.4.5+ يوصى به </li>
 </ul>
 <h3>قبل التثبيت</h3>

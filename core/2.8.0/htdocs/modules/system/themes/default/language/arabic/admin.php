@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'إذا كنت بحاجة إلى مزيد من ا�
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'حزم Composer');
+
+// ---- scaffolded for [arabic] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'المحررات');
+define('_OXYGEN_DARK_MODE', 'الوضع الداكن');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'لا توجد نشرة أمنية منشورة تغطي إصداراً مثبّتاً (تم التحقق عبر Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'التحقق من النشرات الأمنية غير متاح.');

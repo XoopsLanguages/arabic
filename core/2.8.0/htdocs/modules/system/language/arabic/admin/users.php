@@ -153,3 +153,6 @@ define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'مجموعة غير معروفة');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'لا يوجد مستخدم بهذا الاسم');
+
+// ---- scaffolded for [arabic] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'عنوان البريد الإلكتروني غير صالح');

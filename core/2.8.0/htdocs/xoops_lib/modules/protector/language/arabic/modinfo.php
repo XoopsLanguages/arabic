@@ -139,4 +139,7 @@ if (defined('FOR_XOOPS_LANG_CHECKER') || !defined($constpref . '_LOADED')) {
     // 3.60
     define($constpref . '_ADMINSTATS', 'نظرة عامة');
     define($constpref . '_BANIP_TIME0DSC', 'مدة التعليق (بالثواني) للحظر التلقائي لعناوين IP');
+    // 3.6.3
+    define($constpref . '_DISABLE_XMLRPC', 'XML-RPC');
+    define($constpref . '_DISABLE_XMLRPC_BUGS', 'XML-RPC وثغرات XOOPS 2.0.9.2');
 }

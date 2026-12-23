@@ -196,9 +196,6 @@ define('_MD_AM_SSLLINKDSC', '');
 define('_MD_AM_MAILER', 'إعداد البريد الإلكتروني');
 define('_MD_AM_MAILER_MAIL', 'PHP mail()');
 define('_MD_AM_MAILER_SENDMAIL', 'sendmail');
-define('_MD_AM_MAILER_SMTP', 'SMTP');
-define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
-define('_MD_AM_MAILER_QMAIL', 'qmail');
 define('_MD_AM_MAILER_', '');
 define('_MD_AM_MAILFROM', 'عنوان المرسل');
 define('_MD_AM_MAILFROMDESC', '');
@@ -331,7 +328,32 @@ define('_MD_AM_TWOFACTORMODEDSC', 'إيقاف يوقف مؤقتًا كل تحد�
 define('_MD_AM_TWOFACTORMODE_OFF', 'إيقاف (متوقف مؤقتًا)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'اختياري');
 
-// 2.8.0
+// ---- scaffolded for [arabic] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'المحررات');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'أزرار شريط أدوات SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'الأزرار المعروضة في شريط أدوات SCEditor. تحتفظ بترتيبها وتجميعها المعتادين؛ ألغِ تحديد زر لإخفائه. يظهر زر mp3 فقط عندما يكون امتداد mp3 مفعّلاً في ملف config.php الخاص بـ textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'إضافات SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'إضافات SCEditor الاختيارية المراد تحميلها: autosave (يستعيد النص غير المرسل)، autoyoutube (يحوّل روابط YouTube الملصقة إلى مقاطع فيديو)، plaintext (اللصق كنص عادي)، undo (سجل التراجع والإعادة).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'تفعيل الوجوه التعبيرية في SCEditor؟');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'يعرض زر الوجوه التعبيرية ويحوّل رموز الوجوه إلى صور أثناء الكتابة. تأتي الوجوه من النظام > الوجوه التعبيرية.');
+define('_MD_AM_SCEDITOR_RESIZE', 'السماح بتغيير حجم SCEditor؟');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'يتيح للمستخدمين سحب الحافة السفلية لتغيير حجم المحرر.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'جعل SCEditor ينمو مع محتواه؟');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'يزيد ارتفاع المحرر تلقائياً مع نمو النص.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'تفعيل التدقيق الإملائي في SCEditor؟');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'يستخدم المدقق الإملائي للمتصفح أثناء الكتابة.');
+define('_MD_AM_SCEDITOR_WIDTH', 'عرض SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'العرض الافتراضي، مثل 100% أو 600px. الوحدة التي تحدد عرضها الخاص تحتفظ به.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'ارتفاع SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'الارتفاع الافتراضي، مثل 400px. الوحدة التي تحدد ارتفاعها الخاص تحتفظ به.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'فئة إفلات الصور في SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'معرّف فئة الصور التي تستقبل الصور المُفلتة أو الملصقة في المحرر (انظر النظام > الصور). القيمة 0 تعطّل ذلك. يمكن فقط للمستخدمين المسجلين الذين يُسمح لهم بالرفع إلى تلك الفئة إفلات الصور.');
+
+// XOOPS 2.8.0
 define('_MD_AM_SAMESITE_LAX', 'Lax');
 define('_MD_AM_SAMESITE_STRICT', 'صارم');
 define('_MD_AM_SAMESITE_NONE', 'لا شيء');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— الافتراضي للموقع —');

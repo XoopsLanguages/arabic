@@ -12,7 +12,7 @@ define('_AM_TH_AGENT', 'الوكيل');
 define('_AM_TH_TYPE', 'النوع');
 define('_AM_TH_DESCRIPTION', 'الوصف');
 define('_AM_TH_BADIPS', 'عناوين IP المحظورة<br><br><span style="font-weight:normal;">اكتب كل عنوان IP في سطر<br>فارغ يعني أن جميع عناوين IP مسموح بها</span>');
-define('_AM_TH_GROUP1IPS', 'عناوين IP المسموح بها للمجموعة=1<br><br><span style="font-weight:normal;">اكتب كل عنوان IP في سطر.<br>192.168. يعني 192.168.*<br>فارغ يعني أن جميع عناوين IP مسموح بها</span>');
+define('_AM_TH_GROUP1IPS', 'عناوين IP المسموح بها للمجموعة=1<br><br><span style="font-weight:normal;">أدخل عنواناً أو بادئة واحدة في كل سطر. تنتهي البادئات بنقطة أو نقطتين (192.168. أو 2001:db8:).<br>أدرج عنوان IP الحالي الخاص بك أو اتركه فارغاً للسماح بجميع عناوين IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'سجل مضغوط');
 define('_AM_BUTTON_COMPACTLOG', 'اضغطه!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'سيتم إزالة السجلات المكررة (IP، النوع)');
@@ -73,3 +73,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', 'الشهر الماضي');
 define('_AM_ADMINSTATS_LAST_WEEK', 'الأسبوع الماضي');
 define('_AM_ADMINSTATS_LAST_DAY', 'اليوم الماضي');
 define('_AM_ADMINSTATS_LAST_HOUR', 'الساعة الماضية');
+
+// ---- scaffolded for [arabic] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'لم تُحفظ أي من القائمتين. أدخل عناوين أو بادئات صالحة للمجموعة 1 تتضمن عنوان IP الحالي الخاص بك، أو اترك الحقل فارغاً للسماح بجميع عناوين IP.');
