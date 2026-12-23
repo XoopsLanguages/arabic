@@ -59,7 +59,7 @@ define('_MD_AM_SESSNAMEDSC', "اسم الجلسة (صالح فقط عندما ي
 define('_MD_AM_SESSEXPIRE', 'انتهاء الجلسة');
 define('_MD_AM_SESSEXPIREDSC', "الحد الأقصى لمدة خمول الجلسة بالدقائق (صالح فقط عندما يتم تفعيل 'استخدام جلسة مخصصة').");
 define('_MD_AM_SESSSAMESITE', 'ملف تعريف ارتباط الجلسة SameSite');
-define('_MD_AM_SESSSAMESITE_DSC', 'سمة SameSite لملف تعريف الارتباط للجلسة. استخدم "بلا" فقط عند الحاجة؛ فهو يتطلب Secure=true في المتصفحات الحديثة.');
+define('_MD_AM_SESSSAMESITE_DSC', 'سمة SameSite لملف تعريف الارتباط للجلسة. استخدم "None" فقط عند الحاجة؛ فهو يتطلب Secure=true في المتصفحات الحديثة.');
 define('_MD_AM_SESSSECURE', 'ملف تعريف ارتباط الجلسة آمن');
 define('_MD_AM_SESSSECURE_DSC', 'عند التمكين، يتم إرسال ملف تعريف ارتباط الجلسة فقط عبر HTTPS. إذا تم تحديد SameSite=None، فسيتم فرض ذلك.');
 define('_MD_AM_BANNERS', 'تفعيل الإعلانات؟');
@@ -351,8 +351,8 @@ define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'معرّف فئة الصور التي 
 
 // XOOPS 2.8.0
 define('_MD_AM_SAMESITE_LAX', 'Lax');
-define('_MD_AM_SAMESITE_STRICT', 'صارم');
-define('_MD_AM_SAMESITE_NONE', 'لا شيء');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
 define('_MD_AM_MAILER_SMTP', 'SMTP');
 define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
 define('_MD_AM_MAILER_QMAIL', 'qmail');
