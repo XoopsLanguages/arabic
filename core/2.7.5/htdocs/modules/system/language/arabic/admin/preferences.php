@@ -59,7 +59,7 @@ define('_MD_AM_SESSNAMEDSC', "اسم الجلسة (صالح فقط عندما ي
 define('_MD_AM_SESSEXPIRE', 'انتهاء الجلسة');
 define('_MD_AM_SESSEXPIREDSC', "الحد الأقصى لمدة خمول الجلسة بالدقائق (صالح فقط عندما يتم تفعيل 'استخدام جلسة مخصصة').");
 define('_MD_AM_SESSSAMESITE', 'ملف تعريف ارتباط الجلسة SameSite');
-define('_MD_AM_SESSSAMESITE_DSC', 'سمة SameSite لملف تعريف الارتباط للجلسة. استخدم "بلا" فقط عند الحاجة؛ فهو يتطلب Secure=true في المتصفحات الحديثة.');
+define('_MD_AM_SESSSAMESITE_DSC', 'سمة SameSite لملف تعريف الارتباط للجلسة. استخدم "None" فقط عند الحاجة؛ فهو يتطلب Secure=true في المتصفحات الحديثة.');
 define('_MD_AM_SESSSECURE', 'ملف تعريف ارتباط الجلسة آمن');
 define('_MD_AM_SESSSECURE_DSC', 'عند التمكين، يتم إرسال ملف تعريف ارتباط الجلسة فقط عبر HTTPS. إذا تم تحديد SameSite=None، فسيتم فرض ذلك.');
 define('_MD_AM_BANNERS', 'تفعيل الإعلانات؟');
